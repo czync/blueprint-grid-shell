@@ -1,0 +1,9 @@
+node_modules
+outputs
+test-results
+work
+.tanstack
+.impeccable/*
+!.impeccable/design.json
+*.tsbuildinfo
+.DS_Store

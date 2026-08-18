@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-17T18:12:17Z",
+  "title": "Design System: Working Coordinate Field",
+  "extensions": {
+    "colorMeta": {
+      "registration-blue": {
+        "role": "primary",
+        "displayName": "Registration Blue",
+        "canonical": "#001aff",
+        "tonalRamp": ["#000522", "#000a52", "#001083", "#0016b4", "#001aff", "#5264ff", "#a5adff", "#eef0ff"]
+      },
+      "registration-blue-hover": {
+        "role": "primary",
+        "displayName": "Registration Blue Hover",
+        "canonical": "#0014cc",
+        "tonalRamp": ["#000522", "#000a52", "#001083", "#0014cc", "#3349e8", "#7180f4", "#afb8fb", "#eef0ff"]
+      },
+      "registration-blue-soft": {
+        "role": "primary",
+        "displayName": "Registration Blue Soft",
+        "canonical": "rgb(0 26 255 / 7%)",
+        "tonalRamp": ["#000522", "#000a52", "#001083", "#0016b4", "#001aff", "#5264ff", "#a5adff", "#eef0ff"]
+      },
+      "registration-blue-faint": {
+        "role": "primary",
+        "displayName": "Registration Blue Faint",
+        "canonical": "rgb(0 26 255 / 3.5%)",
+        "tonalRamp": ["#000522", "#000a52", "#001083", "#0016b4", "#001aff", "#5264ff", "#a5adff", "#eef0ff"]
+      },
+      "graphite-ink": {
+        "role": "neutral",
+        "displayName": "Graphite Ink",
+        "canonical": "#111827",
+        "tonalRamp": ["#080c14", "#111827", "#293247", "#4a556d", "#697386", "#9aa2b2", "#cdd2dc", "#f2f4f8"]
+      },
+      "graphite-copy": {
+        "role": "neutral",
+        "displayName": "Graphite Copy",
+        "canonical": "#2d3648",
+        "tonalRamp": ["#080c14", "#111827", "#2d3648", "#4a556d", "#697386", "#9aa2b2", "#cdd2dc", "#f2f4f8"]
+      },
+      "field-copy": {
+        "role": "neutral",
+        "displayName": "Field Copy",
+        "canonical": "#697386",
+        "tonalRamp": ["#080c14", "#111827", "#2d3648", "#4a556d", "#697386", "#9aa2b2", "#cdd2dc", "#f2f4f8"]
+      },
+      "cool-paper": {
+        "role": "neutral",
+        "displayName": "Cool Daylight Paper",
+        "canonical": "#f7f9fc",
+        "tonalRamp": ["#141923", "#303746", "#596174", "#858da0", "#aeb5c4", "#d5dae5", "#edf0f6", "#f7f9fc"]
+      },
+      "workspace-white": {
+        "role": "neutral",
+        "displayName": "Workspace White",
+        "canonical": "#fbfcff",
+        "tonalRamp": ["#141923", "#303746", "#596174", "#858da0", "#aeb5c4", "#d5dae5", "#edf0f6", "#fbfcff"]
+      },
+      "solid-white": {
+        "role": "neutral",
+        "displayName": "Solid White",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#141923", "#303746", "#596174", "#858da0", "#aeb5c4", "#d5dae5", "#edf0f6", "#ffffff"]
+      },
+      "grid-minor": {
+        "role": "neutral",
+        "displayName": "8px Minor Grid",
+        "canonical": "rgb(28 47 87 / 1.1%)",
+        "tonalRamp": ["#09101f", "#14213c", "#24375c", "#3f5379", "#657492", "#96a0b2", "#cbd0da", "#f1f3f7"]
+      },
+      "grid-cell": {
+        "role": "neutral",
+        "displayName": "32px Cell Grid",
+        "canonical": "rgb(18 38 82 / 2.2%)",
+        "tonalRamp": ["#08101f", "#122652", "#233c68", "#42567f", "#687795", "#98a2b5", "#cbd1dc", "#f1f3f8"]
+      },
+      "grid-major": {
+        "role": "primary",
+        "displayName": "128px Major Grid",
+        "canonical": "rgb(0 26 255 / 4.1%)",
+        "tonalRamp": ["#000522", "#000a52", "#001083", "#0016b4", "#001aff", "#5264ff", "#a5adff", "#eef0ff"]
+      },
+      "rule-soft": {
+        "role": "neutral",
+        "displayName": "Soft Rule",
+        "canonical": "#d8deea",
+        "tonalRamp": ["#141923", "#303746", "#596174", "#858da0", "#aab4c7", "#d8deea", "#edf0f6", "#fbfcff"]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Structural Rule",
+        "canonical": "#aab4c7",
+        "tonalRamp": ["#141923", "#303746", "#596174", "#858da0", "#aab4c7", "#d8deea", "#edf0f6", "#fbfcff"]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Strong Rule",
+        "canonical": "#354057",
+        "tonalRamp": ["#0b0f18", "#172033", "#354057", "#58647b", "#7c879a", "#a6adba", "#d0d4dc", "#f3f4f7"]
+      },
+      "stable-green": {
+        "role": "secondary",
+        "displayName": "Stable Green",
+        "canonical": "#087a55",
+        "tonalRamp": ["#031d15", "#043c2b", "#075e42", "#087a55", "#2d9c78", "#67bea2", "#afe1d1", "#effaf6"]
+      },
+      "stable-soft": {
+        "role": "secondary",
+        "displayName": "Stable Soft",
+        "canonical": "rgb(8 122 85 / 7%)",
+        "tonalRamp": ["#031d15", "#043c2b", "#075e42", "#087a55", "#2d9c78", "#67bea2", "#afe1d1", "#effaf6"]
+      },
+      "warning-amber": {
+        "role": "secondary",
+        "displayName": "Warning Amber",
+        "canonical": "#9b4b00",
+        "tonalRamp": ["#2b1300", "#552500", "#793800", "#9b4b00", "#c36e20", "#e29d5c", "#f2cca5", "#fff4e9"]
+      },
+      "warning-soft": {
+        "role": "secondary",
+        "displayName": "Warning Soft",
+        "canonical": "rgb(155 75 0 / 7%)",
+        "tonalRamp": ["#2b1300", "#552500", "#793800", "#9b4b00", "#c36e20", "#e29d5c", "#f2cca5", "#fff4e9"]
+      },
+      "danger-red": {
+        "role": "secondary",
+        "displayName": "Danger Red",
+        "canonical": "#b72e3b",
+        "tonalRamp": ["#30080d", "#5e1119", "#8d1d28", "#b72e3b", "#d65b66", "#e8939b", "#f4c8cc", "#fff1f2"]
+      },
+      "danger-soft": {
+        "role": "secondary",
+        "displayName": "Danger Soft",
+        "canonical": "rgb(183 46 59 / 7%)",
+        "tonalRamp": ["#30080d", "#5e1119", "#8d1d28", "#b72e3b", "#d65b66", "#e8939b", "#f4c8cc", "#fff1f2"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Home and catalog orientation at 32/32." },
+      "page-title": { "displayName": "Page Title", "purpose": "Route titles at 28/32, reducing to 24/32 on mobile." },
+      "metric": { "displayName": "Metric", "purpose": "High-scan values with tabular, lining, slashed-zero numerals." },
+      "headline": { "displayName": "Headline", "purpose": "Major workspace section titles at 16/24." },
+      "title": { "displayName": "Title", "purpose": "Compact controls, resources, and action-row titles at 12/16." },
+      "body": { "displayName": "Body", "purpose": "Primary explanatory interface copy at 13/20." },
+      "control": { "displayName": "Control", "purpose": "Buttons and compact actions at 13/20 medium." },
+      "compact": { "displayName": "Compact", "purpose": "Supporting interface copy at 12/16." },
+      "navigation": { "displayName": "Navigation", "purpose": "Sidebar and shell navigation at 12/16 medium." },
+      "coordinate": { "displayName": "Coordinate", "purpose": "Status labels and coordinate axes at 10/16." },
+      "data": { "displayName": "Data", "purpose": "Identifiers, durations, and operational metadata at 11/16." }
+    },
+    "shadows": [
+      {
+        "name": "sheet",
+        "value": "20px 0 48px rgb(16 21 36 / 14%)",
+        "purpose": "Separates a transient mobile or off-canvas Sheet from the field."
+      },
+      {
+        "name": "dropdown",
+        "value": "0 12px 32px rgb(16 21 36 / 14%)",
+        "purpose": "Gives a transient Dropdown Menu enough depth to cross ruled content."
+      },
+      {
+        "name": "ask-action",
+        "value": "0 8px 24px rgb(0 26 255 / 18%)",
+        "purpose": "Locates the floating Ask action without elevating persistent workspace surfaces."
+      }
+    ],
+    "motion": [
+      {
+        "name": "sidebar",
+        "value": "200ms linear",
+        "purpose": "Coordinates expanded and icon-sidebar geometry."
+      },
+      {
+        "name": "scaffold-layout",
+        "value": "320ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Moves topology, decision, and graph geometry into the generated state."
+      },
+      {
+        "name": "scaffold-copy",
+        "value": "240ms ease",
+        "purpose": "Settles supporting Scaffold decisions and evidence."
+      },
+      {
+        "name": "scaffold-tracer",
+        "value": "1.6s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Moves the 8px trace point along the authored topology path."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Collapses animation and transition duration when reduced motion is requested."
+      }
+    ],
+    "breakpoints": [
+      { "name": "fluid-rail", "value": "1600px" },
+      { "name": "mobile-sheet", "value": "959px" },
+      { "name": "stacked-mobile", "value": "680px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The 36px square primary action in registration blue.",
+      "html": "<button class=\"ds-button-primary\" type=\"button\">Generate</button>",
+      "css": ".ds-button-primary { height: 36px; padding: 0 12px; color: #fff; background: var(--accent, #001aff); border: 1px solid var(--accent, #001aff); border-radius: 0; font: 500 13px/20px \"IBM Plex Sans\", sans-serif; cursor: pointer; } .ds-button-primary:hover { background: var(--accent-hover, #0014cc); border-color: var(--accent-hover, #0014cc); } .ds-button-primary:active { background: #0010a8; border-color: #0010a8; } .ds-button-primary:focus-visible { outline: 2px solid var(--focus, #001aff); outline-offset: 2px; } .ds-button-primary:disabled { opacity: .5; cursor: not-allowed; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "A 36px secondary action that stays inside the ruled field.",
+      "html": "<button class=\"ds-button-outline\" type=\"button\">Reset</button>",
+      "css": ".ds-button-outline { height: 36px; padding: 0 12px; color: var(--ink, #111827); background: var(--paper, #f7f9fc); border: 1px solid var(--rule-soft, #d8deea); border-radius: 0; font: 500 13px/20px \"IBM Plex Sans\", sans-serif; cursor: pointer; } .ds-button-outline:hover { color: var(--accent, #001aff); border-color: var(--rule, #aab4c7); background: var(--surface-solid, #fff); } .ds-button-outline:focus-visible { outline: 2px solid var(--focus, #001aff); outline-offset: 2px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "A low-emphasis action with no resting container fill.",
+      "html": "<button class=\"ds-button-ghost\" type=\"button\">View run</button>",
+      "css": ".ds-button-ghost { height: 36px; padding: 0 12px; color: var(--ink-2, #2d3648); background: transparent; border: 1px solid transparent; border-radius: 0; font: 500 13px/20px \"IBM Plex Sans\", sans-serif; cursor: pointer; } .ds-button-ghost:hover { color: var(--accent, #001aff); background: var(--accent-faint, rgb(0 26 255 / 3.5%)); } .ds-button-ghost:focus-visible { outline: 2px solid var(--focus, #001aff); outline-offset: 2px; }"
+    },
+    {
+      "name": "Field Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "The square 36px Base UI field used for Ask and compact input.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Ask Atlas</span><input class=\"ds-input\" type=\"text\" placeholder=\"Describe the signal\"></label>",
+      "css": ".ds-field { display: grid; gap: 8px; color: var(--muted, #697386); font: 500 12px/16px \"IBM Plex Sans\", sans-serif; } .ds-input { height: 36px; padding: 0 12px; color: var(--ink, #111827); background: var(--paper, #f7f9fc); border: 1px solid var(--rule-soft, #d8deea); border-radius: 0; caret-color: var(--accent, #001aff); font: 400 13px/20px \"IBM Plex Sans\", sans-serif; } .ds-input:hover { border-color: var(--rule, #aab4c7); } .ds-input:focus-visible { border-color: var(--accent, #001aff); outline: 2px solid var(--focus, #001aff); outline-offset: 2px; }"
+    },
+    {
+      "name": "Active Sidebar Item",
+      "kind": "nav",
+      "refersTo": "sidebar-item-active",
+      "description": "The official Sidebar active state, square and registered to a 40px row.",
+      "html": "<a class=\"ds-sidebar-active\" href=\"#\" aria-current=\"page\"><span class=\"ds-sidebar-mark\" aria-hidden=\"true\"></span><span>Scaffold</span></a>",
+      "css": ".ds-sidebar-active { height: 40px; padding: 0 16px; display: flex; align-items: center; gap: 12px; color: var(--accent, #001aff); background: var(--accent-soft, rgb(0 26 255 / 7%)); border-radius: 0; text-decoration: none; font: 500 12px/16px \"IBM Plex Sans\", sans-serif; } .ds-sidebar-mark { width: 8px; height: 8px; border: 1px solid currentColor; } .ds-sidebar-active:hover { background: rgb(0 26 255 / 10%); } .ds-sidebar-active:focus-visible { outline: 2px solid var(--focus, #001aff); outline-offset: -2px; }"
+    },
+    {
+      "name": "Status Axis",
+      "kind": "chip",
+      "refersTo": "status-axis",
+      "description": "A text-and-dot status with an explicit baseline and no pill container.",
+      "html": "<span class=\"ds-status\" data-bp-status-label=\"stable\"><span class=\"ds-status-dot\" aria-hidden=\"true\"></span><span>Stable</span></span>",
+      "css": ".ds-status { min-height: 16px; display: inline-flex; align-items: center; gap: 8px; color: var(--ink-2, #2d3648); background: transparent; font: 400 10px/16px \"IBM Plex Mono\", monospace; letter-spacing: .06em; text-transform: uppercase; } .ds-status-dot { width: 8px; height: 8px; flex: 0 0 8px; border-radius: 50%; background: var(--success, #087a55); }"
+    },
+    {
+      "name": "40-cell Content Rail",
+      "kind": "custom",
+      "refersTo": "content-rail",
+      "description": "The atlas-bp-40c authored rail with visible field beyond its right edge.",
+      "html": "<div class=\"ds-field\"><main class=\"ds-rail\" data-bp-rail=\"40c\"><div class=\"ds-region\">40 cells · 1280px</div></main></div>",
+      "css": ".ds-field { width: 1600px; min-height: 160px; overflow: hidden; color: var(--ink, #111827); background-color: var(--paper, #f7f9fc); background-image: linear-gradient(to right, var(--grid-cell-line, rgb(18 38 82 / 2.2%)) 1px, transparent 1px); background-size: 32px 32px; } .ds-rail { width: 1280px; margin-left: 32px; } .ds-region { height: 128px; padding: 32px; border-left: 1px solid var(--rule, #aab4c7); border-bottom: 1px solid var(--rule-soft, #d8deea); font: 500 11px/16px \"IBM Plex Mono\", monospace; }"
+    },
+    {
+      "name": "Blueprint Data Table",
+      "kind": "custom",
+      "refersTo": "data-table",
+      "description": "A one-cell header and two-cell row with an end-aligned numeric axis.",
+      "html": "<table class=\"ds-table\"><thead><tr><th>Resource</th><th>Status</th><th class=\"ds-numeric\">Latency</th></tr></thead><tbody><tr><td>payments-api</td><td><span class=\"ds-table-dot\"></span>Stable</td><td class=\"ds-numeric\">184 ms</td></tr></tbody></table>",
+      "css": ".ds-table { width: 100%; border-collapse: collapse; table-layout: fixed; color: var(--ink, #111827); background: transparent; font: 400 11px/16px \"IBM Plex Mono\", monospace; font-variant-numeric: tabular-nums lining-nums slashed-zero; } .ds-table th { height: 32px; padding: 0 16px; color: var(--muted, #697386); border-bottom: 1px solid var(--rule, #aab4c7); text-align: left; font-weight: 500; } .ds-table td { height: 64px; padding: 0 16px; border-bottom: 1px solid var(--rule-soft, #d8deea); } .ds-numeric { text-align: right !important; } .ds-table-dot { width: 8px; height: 8px; margin-right: 8px; display: inline-block; border-radius: 50%; background: var(--success, #087a55); } .ds-table tbody tr:hover { background: var(--accent-faint, rgb(0 26 255 / 3.5%)); }"
+    },
+    {
+      "name": "Transient Sheet",
+      "kind": "custom",
+      "refersTo": "sheet",
+      "description": "The square Base UI mobile and off-canvas layer.",
+      "html": "<aside class=\"ds-sheet\" aria-label=\"Navigation\"><strong>Workspace</strong><nav><a href=\"#\">Overview</a><a href=\"#\">Scaffold</a></nav></aside>",
+      "css": ".ds-sheet { width: min(432px, calc(100vw - 24px)); min-height: 240px; padding: 24px; color: var(--ink, #111827); background: var(--surface-solid, #fff); border-left: 1px solid var(--rule-strong, #354057); border-radius: 0; box-shadow: 20px 0 48px rgb(16 21 36 / 14%); font: 400 13px/20px \"IBM Plex Sans\", sans-serif; } .ds-sheet strong { font-weight: 600; } .ds-sheet nav { margin-top: 24px; display: grid; } .ds-sheet a { height: 40px; padding: 0 16px; display: flex; align-items: center; color: var(--ink-2, #2d3648); border-bottom: 1px solid var(--rule-soft, #d8deea); text-decoration: none; } .ds-sheet a:hover { color: var(--accent, #001aff); background: var(--accent-faint, rgb(0 26 255 / 3.5%)); } .ds-sheet a:focus-visible { outline: 2px solid var(--focus, #001aff); outline-offset: -2px; }"
+    },
+    {
+      "name": "Scaffold Lifecycle Trace",
+      "kind": "custom",
+      "refersTo": "scaffold-tracer",
+      "description": "The 8px evidence trace used during staged runStep topology; mobile retains native node geometry.",
+      "html": "<svg class=\"ds-topology\" viewBox=\"0 0 640 352\" role=\"img\" aria-label=\"Generated topology trace\"><path class=\"ds-trace-path\" d=\"M192 112H352V304H576\"></path><circle class=\"ds-tracer\" r=\"4\"></circle></svg>",
+      "css": ".ds-topology { width: 100%; max-width: 640px; color: var(--accent, #001aff); background: transparent; } .ds-trace-path { fill: none; stroke: currentColor; stroke-width: 1; stroke-opacity: .38; } .ds-tracer { fill: currentColor; offset-path: path(\"M192 112H352V304H576\"); animation: ds-trace 1.6s cubic-bezier(.16, 1, .3, 1) infinite; } @keyframes ds-trace { from { offset-distance: 0%; opacity: 0; } 12%, 88% { opacity: 1; } to { offset-distance: 100%; opacity: 0; } } @media (prefers-reduced-motion: reduce) { .ds-tracer { animation-duration: .01ms; animation-iteration-count: 1; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Working Coordinate Field",
+    "overview": "Atlas is a working coordinate field, not a card-grid dashboard. A single measured plane carries identity into triage, onboarding, and app work without changing visual grammar. The 8 / 32 / 128 grid owns structure, while cool daylight paper, graphite rules, registration blue, square Base UI controls, and IBM Plex keep the product precise and operational.\n\nAt the 1920 × 1080 reference viewport, a fixed 64px topbar and an optional 256px sidebar frame a 40-cell, 1280px authored rail. The rail deliberately stops before the viewport edge: the visible right field is part of the composition, not unused space.\n\nIdentity resolves the destination before the workspace asks for action: zero applications enter onboarding, one enters its application workbench, and many enter Home triage. Once an application is known, one application context owns its name, owner, contact, environment, repository, account, workspace, and pipeline across shell and surface.\n\nThe final implementation review disposition is ship. The shipping Playwright contract passes 11 / 11 tests, and the V15 Chromium DPR 2 reference remains 354 / 354 checks passed with zero warnings.",
+    "keyCharacteristics": [
+      "Measured, not boxed. Regions, rows, rules, and data columns resolve to the coordinate field instead of floating as independent cards.",
+      "One system across three shells. Global, onboarding, and app modes share the same topbar, rail, type, rules, and fixture truth while changing navigation density.",
+      "Identity precedes destination. Zero, one, and many application results resolve to onboarding, a single workbench, or Home triage before operational chrome appears.",
+      "Evidence gates progress. Onboarding stages are inspectable in order, but completion and hand-off advance only when captured evidence satisfies completedThrough.",
+      "Operational hierarchy. Registration blue locates active structure and action; graphite carries content; semantic colors report state without becoming decoration.",
+      "Evidence is aligned. Baselines, status dots, numeric axes, table cells, and topology geometry expose stable anchors that can be inspected and tested.",
+      "Breathing field is intentional. The 40-cell rail preserves open canvas to the right at the reference viewport and avoids stretching authored content to fill every screen."
+    ],
+    "rules": [
+      {
+        "name": "Registration, not decoration",
+        "body": "Blue marks active structure, action, focus, or an owned coordinate. It is never scattered merely to make the field feel more branded.",
+        "section": "colors"
+      },
+      {
+        "name": "Language for intent, Mono for evidence",
+        "body": "Use Sans to tell the operator what can happen and Mono to show where, when, how much, and in what state it happened.",
+        "section": "typography"
+      },
+      {
+        "name": "One plane",
+        "body": "Navigation, status, topology, evidence, and activity share a continuous coordinate field; do not repackage each concern as an isolated card.",
+        "section": "layout"
+      },
+      {
+        "name": "One owner per line",
+        "body": "Every visible border or registration rule belongs to exactly one shell, region, or primitive. Adjacent components do not double-draw the same separator.",
+        "section": "layout"
+      },
+      {
+        "name": "Preserve the breathing field",
+        "body": "The rail is authored at 40 cells. At large viewports, retain the visible right field instead of centering, stretching, or filling it.",
+        "section": "layout"
+      },
+      {
+        "name": "Elevation proves transience",
+        "body": "If a surface remains in the normal page flow, use grid, rule, or wash—not a shadow—to establish its place.",
+        "section": "elevation"
+      },
+      {
+        "name": "Square by default, circle by meaning",
+        "body": "A circle denotes a status point or moving trace. It is not a generic way to soften controls.",
+        "section": "shapes"
+      },
+      {
+        "name": "Context has one owner",
+        "body": "Shell and workbench surfaces read the same application context. A route may select an application, but it may not invent or override its operational facts.",
+        "section": "components"
+      },
+      {
+        "name": "Identity before destination",
+        "body": "Resolve zero, one, or many applications first; then reveal only the shell and next action appropriate to that result.",
+        "section": "components"
+      },
+      {
+        "name": "Evidence advances the path",
+        "body": "A URL can reveal a pending stage, but only completedThrough evidence can unlock its completion and hand-off actions.",
+        "section": "components"
+      },
+      {
+        "name": "The fixture truth rule",
+        "body": "A synthetic interface must say SYNTHETIC, make implemented actions real, and make unavailable actions explicitly unavailable. It must never imitate a live control that cannot respond.",
+        "section": "components"
+      },
+      {
+        "name": "Unknown withholds action",
+        "body": "Unresolved context shows unknowns, withholds operational evidence, and disables source-dependent action; it never substitutes plausible fixture data.",
+        "section": "components"
+      },
+      {
+        "name": "The graph becomes the run",
+        "body": "Catalog choice establishes what may run; generation then changes topology, decision balance, run state, and revealed artifacts together. Motion traces evidence-bearing state change rather than decorating a static diagram.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do align shell, region, table, baseline, status, and numeric geometry to the 8 / 32 / 128 field.",
+      "Do preserve the 40-cell rail and visible right breathing field at the 1920px reference viewport.",
+      "Do use registration blue for active structure, action, focus, and trace.",
+      "Do use IBM Plex Sans for intent and IBM Plex Mono for coordinates, evidence, and numbers.",
+      "Do give every visible rule one owner and every semantic state a text label.",
+      "Do resolve zero, one, and many application identities before revealing the destination shell.",
+      "Do derive name, ownership, environment, repository, account, workspace, pipeline, health, and action availability from one application context.",
+      "Do advance the nine-stage onboarding hand-off only from captured completedThrough evidence.",
+      "Do begin standalone Scaffold in the governed catalog, then preserve decision, running, and verified completion states.",
+      "Do keep fixture actions either genuinely interactive or visibly disabled with an explanation.",
+      "Do preserve Base UI keyboard, focus, Sheet, Dropdown, Tooltip, and Sidebar behavior.",
+      "Do stack mobile topology nodes vertically without scaling and reduce motion when requested."
+    ],
+    "donts": [
+      "Don't turn the workspace into a centered or evenly distributed card dashboard.",
+      "Don't stretch the authored rail to consume large-screen breathing space.",
+      "Don't double-draw borders between adjacent regions or components.",
+      "Don't use rounded containers, pills, or shadows as generic hierarchy.",
+      "Don't use color, opacity, or a status dot as the only expression of state.",
+      "Don't let a pending onboarding URL reveal completion or hand-off actions before its evidence gate.",
+      "Don't substitute another application's facts when context is unresolved.",
+      "Don't skip the governed catalog when entering standalone Scaffold.",
+      "Don't shrink the mobile topology as a scaled desktop diagram.",
+      "Don't make a fixture control look live when its behavior is unavailable.",
+      "Don't treat decorative kickers or route eyebrows as a system component.",
+      "Don't add motion that fails to explain a state change."
+    ]
+  }
+}
